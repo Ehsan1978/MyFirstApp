@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #f8fbff, #eef4ff);
+  color: #10203a;
+}
+
+.app {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(16, 32, 58, 0.08);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.record-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  border: 0;
+  border-radius: 10px;
+  background: #dfe7ff;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+  color: #10203a;
+  text-decoration: none;
+}
+
+.btn.primary {
+  background: #365bff;
+  color: #fff;
+}
+
+.btn.danger {
+  background: #fcdada;
+  color: #8a1d1d;
+}
+
+label,
+legend,
+#status {
+  font-weight: 600;
+}
+
+fieldset,
+input,
+select,
+textarea {
+  width: 100%;
+  margin: 0.4rem 0 0.9rem;
+  box-sizing: border-box;
+}
+
+input,
+select,
+textarea {
+  border-radius: 10px;
+  border: 1px solid #cad6f7;
+  padding: 0.6rem;
+  font: inherit;
+  background: #fff;
+  color: #10203a;
+}
+
+.memo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.memo-item {
+  border: 1px solid #e2e8fa;
+  border-radius: 12px;
+  padding: 0.8rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.memo-item h3,
+.memo-item p {
+  margin: 0.2rem 0;
+}
+
+.memo-actions {
+  display: flex;
+  gap: 0.6rem;
+}
