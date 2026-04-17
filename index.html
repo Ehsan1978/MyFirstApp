@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice Memo Recorder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Voice Memo Recorder</h1>
+        <p>Record, transcribe, and save voice memos in your browser.</p>
+      </header>
+
+      <section class="controls card">
+        <div class="record-row">
+          <button id="recordBtn" class="btn primary">Start Recording</button>
+          <span id="status" aria-live="polite">Idle</span>
+        </div>
+
+        <fieldset>
+          <legend>Transcription options</legend>
+          <label>
+            <input type="checkbox" id="enableTranscription" checked />
+            Enable live transcription
+          </label>
+
+          <label for="language">Language</label>
+          <select id="language">
+            <option value="en-US">English (US)</option>
+            <option value="en-GB">English (UK)</option>
+            <option value="es-ES">Spanish</option>
+            <option value="fr-FR">French</option>
+            <option value="de-DE">German</option>
+          </select>
+        </fieldset>
+
+        <label for="memoTitle">Memo title</label>
+        <input id="memoTitle" type="text" placeholder="e.g., Meeting notes" />
+
+        <label for="liveTranscript">Live transcript</label>
+        <textarea id="liveTranscript" rows="5" readonly placeholder="Your transcript appears here..."></textarea>
+      </section>
+
+      <section class="memos card">
+        <h2>Saved Memos</h2>
+        <ul id="memoList" class="memo-list"></ul>
+      </section>
+    </main>
+
+    <template id="memoItemTemplate">
+      <li class="memo-item">
+        <div class="memo-content">
+          <h3 class="memo-title"></h3>
+          <p class="memo-meta"></p>
+          <p class="memo-text"></p>
+          <audio controls></audio>
+        </div>
+        <div class="memo-actions">
+          <a class="btn" download>Download audio</a>
+          <button class="btn danger">Delete</button>
+        </div>
+      </li>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
